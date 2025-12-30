@@ -1,0 +1,6 @@
+iView - Browser-Based Image Pixel Inspector
+iView is a lightweight, JavaScript-based image viewer that runs directly in your web browser. It displays images while showing real-time mouse coordinates and pixel values (RGB + alpha channel) as you hover over them.
+​
+What It Does
+The tool provides a simple way to inspect pixel-level information in images without installing any software. Just open the HTML file in a browser, load an image, and move your mouse to see exact pixel coordinates and color values at that position.
+Link: https://yangcha.github.io/iview/iview.html​
